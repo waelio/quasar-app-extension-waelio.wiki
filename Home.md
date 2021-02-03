@@ -13,4 +13,13 @@ What's in this extension:
 1. SEO ready
 1. Meta Ready
 1. PWA/Notifications ready
-1. Config system "undergoing whole new overhaul 
+1. Config system "undergoing whole new overhaul
+
+## Setup
+* Quasar USERS:
+* In a terminal ```quasar ext add waelio```
+* VUE USERS:
+* In terminal ```npm i quasar-app-extension-waelio``` or if using Yarn then ```yarn add quasar-app-extension-waelio``` 
+## In Quasar scenarios, the extension will copy/render the pages to your app, this means you have 100% total control on how you use it, the code is pretty straight forward, maybe too simple for the _gurus_ of you. It is what I have, and I appreciate any feedback, it will give an indication whether to block you or not, sorry I meant, with your positive attitude I can add/implements changes you feel needed.
+## In Vue scenarios, install using yarn or npm, copy the pages/components you need. I believe you can add quasar as a plugin to your vue project, I never tried it yet, maybe I should.
+> To be continued...
